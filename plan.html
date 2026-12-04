@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Trip | Peak Escape</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="logo">
+            <span>PEAK</span> ESCAPE
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="visit.html">Visitor Guide</a></li>
+                <li><a href="plan.html" class="active">Plan Your Trip</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Form Banner -->
+        <section class="page-banner">
+            <p class="small-heading">YOUR NEXT ADVENTURE STARTS HERE</p>
+            <h1>Design Your Mountain Escape</h1>
+            <p>Tell us about your dream journey to Naran and Kaghan.</p>
+        </section>
+
+        <!-- Trip Planner Form -->
+        <section class="form-section section-padding">
+
+            <div class="section-heading">
+                <p class="small-heading">PERSONAL TRAVEL PLANNER</p>
+                <h2>Plan Your Journey</h2>
+                <p>Complete the details below to prepare your travel plan.</p>
+            </div>
+
+            <form action="" method="get">
+
+                <!-- Personal Information -->
+                <fieldset>
+                    <legend>01. Personal Information</legend>
+
+                    <label for="fullname">Full Name</label>
+                    <input type="text"
+                           id="fullname"
+                           name="fullname"
+                           placeholder="Enter your full name"
+                           required
+                           autofocus>
+
+                    <label for="email">Email Address</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="example@email.com"
+                           required>
+
+                    <label for="phone">Mobile Number</label>
+                    <input type="tel"
+                           id="phone"
+                           name="phone"
+                           placeholder="03XXXXXXXXX"
+                           pattern="03[0-9]{9}"
+                           required>
+
+                    <label for="departure">Departure City</label>
+                    <input list="cities"
+                           id="departure"
+                           name="departure"
+                           placeholder="Choose your departure city"
+                           required>
+
+                    <datalist id="cities">
+                        <option value="Lahore">
+                        <option value="Islamabad">
+                        <option value="Peshawar">
+                        <option value="Karachi">
+                        <option value="Mardan">
+                        <option value="Rawalpindi">
+                    </datalist>
+
+                </fieldset>
+
+                <!-- Travel Details -->
+                <fieldset>
+                    <legend>02. Travel Details</legend>
+
+                    <label for="travellers">Number of Travellers</label>
+                    <input type="number"
+                           id="travellers"
+                           name="travellers"
+                           min="1"
+                           max="20"
+                           value="2"
+                           required>
+
+                    <label for="arrival">Arrival Date</label>
+                    <input type="date"
+                           id="arrival"
+                           name="arrival"
+                           min="2026-12-04"
+                           required>
+
+                    <label for="time">Preferred Departure Time</label>
+                    <input type="time"
+                           id="time"
+                           name="time"
+                           required>
+
+                    <p class="form-label">Who is joining the trip?</p>
+
+                    <label>
+                        <input type="radio"
+                               name="triptype"
+                               value="Solo"
+                               required>
+                        Solo
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="triptype"
+                               value="Family">
+                        Family
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="triptype"
+                               value="Friends">
+                        Friends
+                    </label>
+
+                    <label for="transport">Preferred Transport</label>
+                    <select id="transport" name="transport" required>
+                        <option value="">Select transport</option>
+
+                        <optgroup label="Road Transport">
+                            <option value="Car">Private Car</option>
+                            <option value="Bus">Tourist Bus</option>
+                            <option value="Jeep">Jeep</option>
+                        </optgroup>
+
+                        <optgroup label="Other Transport">
+                            <option value="Air">Air Travel</option>
+                            <option value="Rail">Train</option>
+                        </optgroup>
+                    </select>
+
+                    <p class="form-label">Activities You Would Like</p>
+
+                    <label>
+                        <input type="checkbox"
+                               name="activities"
+                               value="Sightseeing">
+                        Mountain Sightseeing
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="activities"
+                               value="Photography">
+                        Nature Photography
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="activities"
+                               value="Boating">
+                        Lake Boating
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="activities"
+                               value="Camping">
+                        Camping
+                    </label>
+
+                    <label for="budget">Estimated Travel Budget (PKR)</label>
+                    <input type="range"
+                           id="budget"
+                           name="budget"
+                           min="5000"
+                           max="100000"
+                           step="5000"
+                           value="30000">
+
+                    <label for="requests">Special Requests</label>
+                    <textarea id="requests"
+                              name="requests"
+                              rows="5"
+                              placeholder="Write your travel preferences here..."></textarea>
+
+                </fieldset>
+
+                <!-- Agreement -->
+                <div class="agreement">
+                    <label>
+                        <input type="checkbox"
+                               name="agreement"
+                               value="Agreed"
+                               required>
+                        I confirm that the information provided is correct.
+                    </label>
+                </div>
+
+                <!-- Buttons -->
+                <div class="form-buttons">
+                    <button type="submit">Submit Travel Plan</button>
+                    <button type="reset">Reset Form</button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <h3>PEAK ESCAPE</h3>
+        <p>Make memories in Naran & Kaghan.</p>
+        <p>Student: Azaan Sajid | Roll Number: 2630139</p>
+        <p class="copyright">
+            &copy; 2026 Peak Escape. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,478 @@
+
+/* =====================================
+   PEAK ESCAPE - NARAN & KAGHAN
+   Main Website Stylesheet
+===================================== */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+/* Color Variables */
+:root {
+    --forest: #173B3A;
+    --teal: #6D9B9A;
+    --mist: #DCE9E5;
+    --cream: #F4EBDD;
+    --brown: #B58A61;
+    --white: #FFFFFF;
+    --dark: #253533;
+    --shadow: 0 8px 25px rgba(23, 59, 58, 0.12);
+}
+
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #F8FAF8;
+    color: var(--dark);
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* Header */
+.site-header {
+    width: 100%;
+    min-height: 85px;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--forest);
+    color: var(--white);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--brown);
+    font-family: 'Playfair Display', serif;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding-bottom: 7px;
+    transition: 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #D7C1A6;
+    border-bottom: 2px solid var(--brown);
+}
+
+/* Hero Section */
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    background:
+        linear-gradient(90deg,
+        rgba(15, 43, 42, 0.88),
+        rgba(15, 43, 42, 0.30)),
+        url("../images/naran-hero.jpg") center/cover no-repeat;
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-heading {
+    color: var(--brown);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero-content > p:not(.small-heading) {
+    max-width: 530px;
+    font-size: 1.08rem;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: var(--brown);
+    color: var(--white);
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: var(--cream);
+    color: var(--forest);
+}
+
+/* Common Section Styling */
+.section-padding {
+    padding: 75px 9%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.page-banner h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--forest);
+    font-size: 2.3rem;
+    margin-bottom: 15px;
+}
+
+.intro > p,
+.culture > p {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    font-size: 1.05rem;
+}
+
+/* Place Cards */
+.places {
+    background: var(--mist);
+}
+
+.place-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.place-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.place-card:hover {
+    transform: translateY(-8px);
+}
+
+.place-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.place-info {
+    padding: 23px;
+}
+
+.place-info h3 {
+    color: var(--forest);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+}
+
+/* Travel Tips */
+.travel-tips {
+    background: var(--cream);
+}
+
+.travel-tips ul {
+    max-width: 750px;
+    margin: auto;
+    padding-left: 25px;
+}
+
+.travel-tips li {
+    margin-bottom: 12px;
+}
+
+/* Inner Page Banner */
+.page-banner {
+    text-align: center;
+    padding: 80px 7%;
+    background: linear-gradient(135deg, var(--mist), var(--cream));
+}
+
+.page-banner h1 {
+    font-size: 2.8rem;
+}
+
+/* Tables */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+caption {
+    font-family: 'Playfair Display', serif;
+    color: var(--forest);
+    font-size: 1.2rem;
+    padding: 15px;
+    font-weight: 600;
+}
+
+th,
+td {
+    border: 1px solid #D5E1DC;
+    padding: 15px;
+    text-align: left;
+}
+
+thead th {
+    background: var(--forest);
+    color: var(--white);
+}
+
+tbody th {
+    color: var(--forest);
+}
+
+tbody tr:nth-child(even) {
+    background: #EDF4F1;
+}
+
+tfoot {
+    background: var(--cream);
+    font-weight: 700;
+}
+
+/* Form Section */
+.form-section {
+    max-width: 950px;
+    margin: auto;
+}
+
+form {
+    background: var(--white);
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+fieldset {
+    border: 1px solid #C8DAD4;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+legend {
+    padding: 0 12px;
+    color: var(--forest);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+form label,
+.form-label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: 600;
+    color: var(--forest);
+}
+
+input:not([type="radio"]):not([type="checkbox"]):not([type="range"]),
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #B8CBC4;
+    border-radius: 5px;
+    font: inherit;
+    background: #FAFCFB;
+    color: var(--dark);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--teal);
+    border-color: var(--forest);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: var(--forest);
+    margin-right: 8px;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: var(--forest);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.agreement {
+    margin: 20px 0;
+}
+
+.agreement label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Form Buttons */
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 5px;
+    background: var(--forest);
+    color: var(--white);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: var(--teal);
+}
+
+button[type="reset"] {
+    background: var(--brown);
+}
+
+button[type="reset"]:hover {
+    background: #906B49;
+}
+
+/* Footer */
+.site-footer {
+    background: var(--forest);
+    color: var(--white);
+    text-align: center;
+    padding: 40px 7%;
+}
+
+.site-footer h3 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 3px;
+    color: #D7C1A6;
+    margin-bottom: 12px;
+}
+
+.site-footer p {
+    margin-bottom: 8px;
+}
+
+.copyright {
+    font-size: 0.85rem;
+    margin-top: 15px;
+    color: #DCE9E5;
+}
+
+/* General Links */
+main a:not(.hero-button) {
+    color: var(--forest);
+    font-weight: 600;
+}
+
+main a:not(.hero-button):hover {
+    color: var(--brown);
+}
+
+/* Responsive Design */
+@media (max-width: 850px) {
+    .place-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 2.7rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .place-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-padding {
+        padding: 50px 6%;
+    }
+
+    .page-banner h1 {
+        font-size: 2rem;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    fieldset {
+        padding: 15px;
+    }
+}
